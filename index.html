@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Creative Showcase</p>
+          <h1>Visual Stories in Motion</h1>
+          <p class="hero-copy">
+            Browse a polished gallery with instant filters, animated previews,
+            and a full-screen lightbox experience.
+          </p>
+        </div>
+        <div class="controls">
+          <div class="filter-bar" id="filterBar" aria-label="Image categories"></div>
+          <div class="nav-buttons">
+            <button class="nav-btn" id="prevBtn" aria-label="Previous image">←</button>
+            <button class="nav-btn" id="nextBtn" aria-label="Next image">→</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="gallery-grid" id="galleryGrid" aria-label="Image gallery"></section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="close-btn" id="closeBtn" aria-label="Close preview">×</button>
+      <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">←</button>
+      <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="" />
+        <div class="lightbox-info">
+          <p class="lightbox-category" id="lightboxCategory"></p>
+          <h2 id="lightboxTitle"></h2>
+          <p id="lightboxDescription"></p>
+        </div>
+      </div>
+      <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">→</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
